@@ -1,0 +1,22 @@
+{
+  "roommates": [
+    {
+      "id": "7b6ffc",
+      "nombre": "Kamil Kurtz",
+      "debe": 4000,
+      "recibe": 4500
+    },
+    {
+      "id": "eabe39",
+      "nombre": "Lias Hauglid",
+      "debe": 4500,
+      "recibe": 4000
+    },
+    {
+      "id": "3e7568",
+      "nombre": "Marion Payne",
+      "debe": 0,
+      "recibe": 0
+    }
+  ]
+}
